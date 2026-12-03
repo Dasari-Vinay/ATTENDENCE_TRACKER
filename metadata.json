@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Tracker",
+  "description": "A clean, responsive student attendance tracker with smart miss/attend advice, localStorage persistence, and light/dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
